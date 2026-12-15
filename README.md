@@ -6,6 +6,12 @@ My research spans Embodied AI and Multi-Agent Systems. I'm interested in how age
 
 [LinkedIn](https://www.linkedin.com/in/mouissatrahim/) · [Habr Career](https://career.habr.com/mouissat) · [Hugging Face](https://huggingface.co/rahimdzx)
 
+## Featured experiment: Multi-agent task allocation
+
+Can a shared reservation table reduce duplicated effort? In **100 matched simulations**, three agents with shared task reservations used **26.2% fewer moves on average** than independent nearest-goal agents (47.39 vs. 64.23). Both policies finished every layout; coordination was more efficient in 92 of 100 runs.
+
+[Experiment, methods and source](https://github.com/Rahimdzx/rahimdzx/tree/main/projects/multi-agent-task-allocation) · [Watch the side-by-side replay](https://github.com/Rahimdzx/rahimdzx/blob/main/projects/multi-agent-task-allocation/replay.svg)
+
 ## Featured demo: Tracking a table tennis ball
 
 <a href="https://github.com/Rahimdzx/table-tennis-ball-detection">
