@@ -22,6 +22,19 @@ YOLOv8 detects the ball frame by frame. The tracker uses those detections to fol
 - **[py2edg](https://github.com/Rahimdzx/py2edg)**: Python package for exporting PyTorch vision models to ONNX. [Source and usage](https://github.com/Rahimdzx/py2edg) · [PyPI package](https://pypi.org/project/py2edg/)
 - **[U-Net Segmentation API](https://github.com/Rahimdzx/unet-segmentation-api)**: Research prototype serving dental X-ray segmentation through FastAPI and ONNX Runtime. [Example mask and setup](https://github.com/Rahimdzx/unet-segmentation-api#u-net-segmentation-api)
 
+## Selected research
+
+**[Robust EEG Signal Prediction via Advanced Deep Learning and Ensemble Strategies](https://icmusted.com/documents/ICMUSTED_2024_Proceedings_Book.pdf#page=385)** · ICMUSTED 2024  
+I'm the first author of this study on EEG classification. As a team, we evaluated deep-learning models, including a 1D ResNet with GRU layers, and combined their predictions in an ensemble.
+
+## Embodied AI in practice: Push-T
+
+[![Push-T schematic: observe the block, move the pusher, then measure overlap with the target](assets/pusht-explainer.svg)](https://github.com/huggingface/gym-pusht)
+
+**External benchmark, shown here to illustrate my research area.** In Push-T, a simulated robot uses visual observations to move a T-shaped block into a target region. Unlike object detection alone, this task tests what the policy does with what it sees. One question the benchmark makes concrete: how does the success rate change when the block is partially hidden from the camera?
+
+[Simulation: Hugging Face gym-pusht](https://github.com/huggingface/gym-pusht) · [LeRobot policy and evaluation](https://huggingface.co/lerobot/diffusion_pusht) · [Original Diffusion Policy project by Chi et al.](https://diffusion-policy.cs.columbia.edu/)
+
 ## Technical skills
 
 - **Machine learning & computer vision:** Python, PyTorch, OpenCV, YOLOv8, ResNet, U-Net, ONNX, ONNX Runtime
