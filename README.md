@@ -13,7 +13,13 @@ I'm a PhD researcher focusing on Embodied AI and robotics. My engineering experi
 | [**Table Tennis Ball Detection**](https://github.com/Rahimdzx/table-tennis-ball-detection) | YOLOv8 detects the ball in match footage; tracking and event logic annotate the video. [Demo GIF](https://github.com/Rahimdzx/table-tennis-ball-detection#table-tennis-ball-detection) · [Evaluation results](https://github.com/Rahimdzx/table-tennis-ball-detection#model-performance-metrics) |
 | [**U-Net Segmentation API**](https://github.com/Rahimdzx/unet-segmentation-api) | Dental X-ray segmentation research prototype served through FastAPI and ONNX Runtime. [Example mask and setup](https://github.com/Rahimdzx/unet-segmentation-api#u-net-segmentation-api) |
 
-**Tools:** Python, PyTorch, OpenCV, YOLO, ONNX Runtime, FastAPI, Docker, C++, ROS 2.
+## Technical skills
+
+- **Machine learning & computer vision:** Python, PyTorch, OpenCV, YOLOv8, ResNet, U-Net, ONNX, ONNX Runtime
+- **Robotics & industrial automation:** C++, ROS 2, ArduPilot, FANUC, KUKA, PLC, SCADA
+- **LLM applications & workflow automation:** LangGraph, retrieval-augmented generation (RAG), n8n
+- **Backend, web & data:** FastAPI, SQL, PostgreSQL, JavaScript, HTML, CSS
+- **Deployment & development:** Docker, Linux, Git, CI/CD, Kubernetes, AWS
 
 I'm interested in ML engineering, computer vision and applied robotics R&D roles.
 
