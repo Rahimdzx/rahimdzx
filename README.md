@@ -1,36 +1,20 @@
-# Hello! Welcome to My GitHub Profile! 👋
+# Rabah Mouissat
 
-## Career Overview
-I began my journey at 13, fueled by a passion for technology and cybersecurity. Initially self-taught in malware development, I transitioned to defensive roles, helping companies safeguard their systems against spam and fraud.
+**ML Engineer · Computer Vision · Embodied AI**
 
-In addition to cybersecurity, I have a strong background in machine learning, leading projects in healthcare to enhance diagnostic accuracy and streamline workflows. My experience extends to business, where I've leveraged AI to optimize operations and drive data-driven decision-making.
+I'm a PhD student at Saint Petersburg State University working on Embodied AI and robotics. My engineering experience includes visual defect detection on a production line with YOLOv8 and ResNet, deploying models with FastAPI and Docker, and working with FANUC and KUKA robots.
 
-I also have significant expertise in computer vision, applying deep learning techniques to projects involving image and object recognition, with applications ranging from healthcare to visual inspection processes in various industries.
+## Selected work
 
----
+| Project | What to look at |
+| --- | --- |
+| [**AraCode-7B**](https://huggingface.co/rahimdzx/AraCode-7B-Full) | Open-weight model for generating and explaining code in Arabic. [Model card and weights](https://huggingface.co/rahimdzx/AraCode-7B-Full) · [Hosted inference via Featherless](https://featherless.ai/models/rahimdzx/AraCode-7B-Full) |
+| [**py2edg**](https://github.com/Rahimdzx/py2edg) | Python package for exporting PyTorch vision models to ONNX. [Source and usage](https://github.com/Rahimdzx/py2edg) · [PyPI package](https://pypi.org/project/py2edg/) |
+| [**Table Tennis Ball Detection**](https://github.com/Rahimdzx/table-tennis-ball-detection) | YOLOv8 detects the ball in match footage; tracking and event logic annotate the video. [Demo GIF](https://github.com/Rahimdzx/table-tennis-ball-detection#table-tennis-ball-detection) · [Evaluation results](https://github.com/Rahimdzx/table-tennis-ball-detection#model-performance-metrics) |
+| [**U-Net Segmentation API**](https://github.com/Rahimdzx/unet-segmentation-api) | Dental X-ray segmentation research prototype served through FastAPI and ONNX Runtime. [Example mask and setup](https://github.com/Rahimdzx/unet-segmentation-api#u-net-segmentation-api) |
 
-## Core Values 🌟
-- **Engagement**: I prioritize meaningful tasks.
-- **Teamwork**: I foster a positive team environment.
-- **Opportunity Recognition**: I am dedicated to setting and achieving goals.
+**Tools:** Python, PyTorch, OpenCV, YOLO, ONNX Runtime, FastAPI, Docker, C++, ROS 2.
 
+I'm interested in ML engineering, computer vision and applied robotics R&D roles.
 
-## Contact Information 📧
-**Email**: [Mouissatrabah@gmail.com](mailto:Mouissatrabah@gmail.com)  
-Feel free to reach out directly!
-
----
-
-## Connect with Me 🔗
-- [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=LinkedIn&logoColor=white)](https://www.linkedin.com/in/mouissatrahim/)
-- [![Telegram](https://img.shields.io/badge/-Telegram-26A5E4?style=flat&logo=Telegram&logoColor=white)](https://t.me/rahim2330)
-
----
-
-🏆 **GitHub Profile Trophy**: ![GitHub Trophy](https://github-profile-trophy.vercel.app/?username=Rahimdzx&margin-w=15&margin-h=15)
-
----
-
-📊 **GitHub Stats**:
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=Rahimdzx&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rahimdzx&layout=compact&theme=radical)
+[LinkedIn](https://www.linkedin.com/in/mouissatrahim/) · [Habr Career](https://career.habr.com/mouissat) · [Hugging Face](https://huggingface.co/rahimdzx)
