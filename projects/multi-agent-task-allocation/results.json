@@ -1,0 +1,24 @@
+{
+  "seeds": 100,
+  "budget": 35,
+  "independent": {
+    "complete": 100,
+    "meanJobs": 12,
+    "meanTicks": 21.41,
+    "meanMoves": 64.23,
+    "meanDuplicate": 19.26
+  },
+  "coordinated": {
+    "complete": 100,
+    "meanJobs": 12,
+    "meanTicks": 18.67,
+    "meanMoves": 47.39,
+    "meanDuplicate": 0
+  },
+  "pairedComplete": 100,
+  "moveOutcomes": {
+    "fewer": 92,
+    "tied": 1,
+    "more": 7
+  }
+}
