@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="208" viewBox="0 0 720 208" role="img" aria-labelledby="title desc">
+<title id="title">Push-T benchmark, conceptual illustration</title><desc id="desc">The pusher observes a T-shaped block, moves it, and aligns the block with a target region. This is a schematic, not a simulator output.</desc>
+<rect width="720" height="208" rx="14" fill="#121a29"/>
+<g fill="#eaf0fa" font-family="system-ui, sans-serif" font-size="16" font-weight="600"><text x="24" y="34">01  Observe</text><text x="264" y="34">02  Act</text><text x="504" y="34">03  Evaluate</text></g>
+<g fill="#1d293b" stroke="#394a64"><rect x="20" y="48" width="210" height="114" rx="8"/><rect x="255" y="48" width="210" height="114" rx="8"/><rect x="490" y="48" width="210" height="114" rx="8"/></g>
+<defs><path id="tee" d="M0 0h46v12H29v33H17V12H0z"/></defs>
+<g fill="none" stroke="#83e8ba" stroke-width="2" stroke-dasharray="4 4"><use href="#tee" x="158" y="74"/><use href="#tee" x="393" y="74"/><use href="#tee" x="628" y="74"/></g>
+<g fill="#7fa7ff"><use href="#tee" x="87" y="100" transform="rotate(-16 110 120)"/><use href="#tee" x="360" y="91" transform="rotate(-8 383 110)"/><use href="#tee" x="628" y="74"/></g>
+<g fill="#ffb675"><circle cx="60" cy="128" r="8"/><circle cx="346" cy="128" r="8"/><circle cx="599" cy="139" r="8"/></g>
+<path d="M286 128h43m-7-6 7 6-7 6" fill="none" stroke="#ffb675" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#c6d3e6" font-family="system-ui, sans-serif" font-size="12"><text x="24" y="186">Image + pusher position</text><text x="261" y="186">Policy moves the pusher</text><text x="495" y="186">Measure overlap with target</text></g>
+</svg>
