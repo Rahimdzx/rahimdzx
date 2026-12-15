@@ -2,7 +2,7 @@
 
 **PhD Researcher in Embodied AI · ML Engineer · Computer Vision**
 
-I'm a PhD researcher at Saint Petersburg State University, focusing on Embodied AI and robotics. My engineering experience includes visual defect detection on a production line with YOLOv8 and ResNet, deploying models with FastAPI and Docker, and working with FANUC and KUKA robots.
+I'm a PhD researcher focusing on Embodied AI and robotics. My engineering experience includes visual defect detection on a production line with YOLOv8 and ResNet, deploying models with FastAPI and Docker, and working with FANUC and KUKA robots.
 
 ## Selected work
 
