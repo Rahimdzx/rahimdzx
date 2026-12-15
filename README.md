@@ -1,8 +1,8 @@
 # Rabah Mouissat
 
-**PhD Researcher in Embodied AI · ML Engineer · Computer Vision**
+**PhD Researcher in Embodied AI & Multi-Agent Systems · ML Engineer**
 
-I work on robot perception and computer vision, from training models to deploying them. In industry, I worked on visual defect detection for a production line with YOLOv8 and ResNet, and deployed models using FastAPI and Docker.
+My research spans Embodied AI and Multi-Agent Systems. I'm interested in how agents perceive their surroundings, act, and coordinate. My engineering work focuses on computer vision and model deployment, including visual defect detection on a production line with YOLOv8 and ResNet and deployment with FastAPI and Docker.
 
 [LinkedIn](https://www.linkedin.com/in/mouissatrahim/) · [Habr Career](https://career.habr.com/mouissat) · [Hugging Face](https://huggingface.co/rahimdzx)
 
@@ -43,4 +43,4 @@ I'm the first author of this study on EEG classification. As a team, we evaluate
 - **Backend, web & data:** FastAPI, SQL, PostgreSQL, JavaScript, HTML, CSS
 - **Deployment & development:** Docker, Linux, Git, CI/CD, Kubernetes, AWS
 
-**Open to roles in ML engineering, computer vision, and applied robotics R&D.** [Connect on LinkedIn](https://www.linkedin.com/in/mouissatrahim/)
+**Open to roles in ML engineering and applied R&D across computer vision, robotics, and multi-agent systems.** [Connect on LinkedIn](https://www.linkedin.com/in/mouissatrahim/)
